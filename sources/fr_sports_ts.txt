@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:0,FR_BeinSportsFR3HD
+http://37.187.142.232:8000/live/nqashal ... rtv/859.ts
+#EXTINF:0,FR_BeinSportsFR2HD
+http://37.187.142.232:8000/live/nqashal ... rtv/857.ts
+#EXTINF:0,FR_BeinSportsFR1HD
+http://37.187.142.232:8000/live/nqashal ... rtv/858.ts
+#EXTINF:0,FR_BeinSportsMAX5
+http://37.187.142.232:8000/live/nqashal ... rtv/584.ts
+#EXTINF:0,FR_BeinSportsMAX7
+http://37.187.142.232:8000/live/nqashal ... rtv/102.ts
+#EXTINF:0,FR_BeinSportsMAX8
+http://37.187.142.232:8000/live/nqashal ... rtv/585.ts
+#EXTINF:0,FR_BeinSportsMAX6
+http://37.187.142.232:8000/live/nqashal ... rtv/583.ts
+#EXTINF:0,FR_ABMoteurs
+http://37.187.142.232:8000/live/nqashal ... rtv/577.ts
+#EXTINF:0,FR_Foot+
+http://37.187.142.232:8000/live/nqashal ... rtv/183.ts
+#EXTINF:0,FR_EuroSport2HD
+http://37.187.142.232:8000/live/nqashal ... rtv/186.ts
+#EXTINF:0,FR_EUROSPORT 1 HD
+http://37.187.142.232:8000/live/nqashal ... rtv/101.ts
+#EXTINF:0,FR_canal+sport
+http://37.187.142.232:8000/live/nqashal ... rtv/134.ts
+#EXTINF:0,FR_beINSPORTS2HD
+http://37.187.142.232:8000/live/nqashal ... rtv/165.ts
+#EXTINF:0,FR_beINSPORTS1HD
+http://37.187.142.232:8000/live/nqashal ... rtv/166.ts

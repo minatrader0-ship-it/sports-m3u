@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1,M Sports (1080p)
+https://cdn.rabta.stream/M-Sports/index.m3u8
+#EXTINF:-1,PK Sports (720p)
+https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
+#EXTINF:-1,PTV Sports (1080p)
+http://103.250.28.74:8000/play/a019/index.m3u8

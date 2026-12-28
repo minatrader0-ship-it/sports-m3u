@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1,Setanta Sports 3 (1080p)
+http://85.117.61.84/setanta3/index.m3u8
+#EXTINF:-1,Setanta Sports+ Georgia (1080p)
+http://85.117.61.84/setanta2/index.m3u8

@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:0,Bein Sport1
+http://abod:abod@37.59.164.230:3300/AR:Bein1
+#EXTINF:0,Bein Sport2
+http://abod:abod@37.59.164.230:3300/AR:Bein2
+#EXTINF:0,Bein Sport3
+http://abod:abod@37.59.164.230:3300/AR:Bein3
+#EXTINF:0,Bein Sport4
+http://abod:abod@37.59.164.230:3300/AR:Bein4
+#EXTINF:0,Bein Sport5
+http://abod:abod@37.59.164.230:3300/AR:Bein5
+#EXTINF:0,Bein Sport6
+http://abod:abod@37.59.164.230:3300/AR:Bein6
+#EXTINF:0,Bein Sport7
+http://abod:abod@37.59.164.230:3300/AR:Bein7
+#EXTINF:0,Bein Sport8
+http://abod:abod@37.59.164.230:3300/AR:Bein8
