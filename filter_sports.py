@@ -12,6 +12,13 @@ OUTPUT_FILE = "sports_open.m3u"
 TIMEOUT = 6
 MAX_BACKUPS_PER_CHANNEL = 3
 
+PRIORITY_GROUPS = [
+    "Iraq / Arabic",
+    "Qatar / beIN",
+    "Saudi Arabia",
+    "Jordan",
+]
+
 GROUP_RULES = [
     (("iraq", "arab", "عراق", "عربي", "العراق", "كورد", "kurd"), "Iraq / Arabic"),
     (("qatar", "bein", "alkass"), "Qatar / beIN"),
@@ -35,6 +42,14 @@ GROUP_RULES = [
     (("ziggo", "netherlands", "espn nl"), "Netherlands"),
     (("setanta",), "Setanta Sports"),
 ]
+
+
+def group_sort_key(group: str) -> tuple[int, str]:
+    if group in PRIORITY_GROUPS:
+        return (PRIORITY_GROUPS.index(group), group.lower())
+    if group == "International Sports":
+        return (len(PRIORITY_GROUPS) + 2, group.lower())
+    return (len(PRIORITY_GROUPS) + 1, group.lower())
 
 
 def is_excluded_host(host: str) -> bool:
@@ -194,7 +209,9 @@ def main() -> None:
             grouped[key].append((extinf, final_url))
 
     output_entries = []
-    for key in sorted(grouped.keys(), key=lambda item: (item[0].lower(), item[1])):
+    for key in sorted(
+        grouped.keys(), key=lambda item: (group_sort_key(item[0]), item[1])
+    ):
         streams = grouped[key][: 1 + MAX_BACKUPS_PER_CHANNEL]
         primary_extinf, primary_url = streams[0]
         output_entries.append((primary_extinf, primary_url))
