@@ -1,0 +1,215 @@
+Billiard TV (US) Geo
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01267-triplebmedia-billiardtv-lgus/playlist.m3u8
+
+Billiard TV (CA) Geo
+https://amg01267-tripleb-amg01267c1-lg-ca-1303.playouts.now.amagi.tv/playlist/amg01267-tripleb-billiardstv-lgca/playlist.m3u8
+
+BR Sports (US) Geo
+https://amg00136-wbd-amg00136c43-lg-us-5711.playouts.now.amagi.tv/playlist.m3u8
+
+Boxing (US) Geo
+https://amg00136-wbd-amg00136c41-lg-us-3570.playouts.now.amagi.tv/playlist.m3u8
+
+Competencias (US)
+https://spt-competencias-1-us.lg.wurl.tv/playlist.m3u8
+
+TSN The Ocho (CA) Geo
+https://amg00089-bellmedia-amg00089c11-lg-ca-3226.playouts.now.amagi.tv/playlist/amg00089-bellmediafast-tsntheocho-lgca/playlist.m3u8
+
+DAZN (CA) Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-dazntv-lgca/playlist.m3u8
+
+DAZN Fast (DE) Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznfast-lgde/playlist.m3u8
+
+DAZN Rise (DE) Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznrise-lgde/playlist.m3u8
+
+DAZN Ringside (US) Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznringside-lgus/playlist.m3u8
+
+DP World Tour Live (US) Geo
+https://amg12058-c15studio-amg12058c6-lg-us-5876.playouts.now.amagi.tv/playlist.m3u8
+
+DP World Tour (CA) Geo
+https://amg12058-c15studio-amg12058c6-lg-ca-5914.playouts.now.amagi.tv/playlist.m3u8
+
+F1 TV (US) Geo
+https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+
+Fuel TV Brazil PT (BR)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbrpt-lgbr/playlist.m3u8
+
+Fuel TV (DE)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeade-lgde/playlist.m3u8
+
+Fuel TV (ES)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeaes-lges/playlist.m3u8
+
+Fuel TV (FR)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeafr-lgfr/playlist.m3u8
+
+Fuel TV (IT)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeaen-lgit/playlist.m3u8
+
+Fuel TV (MX)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvuses-lgmx/playlist.m3u8
+
+Fuel TV (NL)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeaen-lgnl/playlist.m3u8
+
+Fuel TV (GB)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvemeaen-lggb/playlist.m3u8
+
+Lacrosse (CA) Geo
+https://amg01267-tripleb-amg01267c2-lg-ca-4770.playouts.now.amagi.tv/playlist.m3u8
+
+Lacrosse (US) Geo
+https://amg01267-tripleb-amg01267c2-lg-us-4759.playouts.now.amagi.tv/playlist.m3u8
+
+Lucha Libre (US) Geo
+https://amg17334-luchalibre-amg17334c1-lg-us-6732.playouts.now.amagi.tv/playlist.m3u8
+
+Mav TV Select (US) Geo
+https://amg00378-mavtv-amg00378c4-lg-us-1984.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-mavtvselectdomestic-lgus/playlist.m3u8
+
+MTRSPT 1 (AU)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lgau/playlist.m3u8
+
+Mtrsprt 1 (DE)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lgde/playlist.m3u8
+
+Mtrsprt 1 (ES)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lges/playlist.m3u8
+
+Mtrsprt 1 (FR)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lgfr/playlist.m3u8
+
+Mtrspt 1 alt (GB)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lggb/playlist.m3u8
+
+Mtrsprt 1 (IT)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lgit/playlist.m3u8
+
+One Fighting Championship (US) via Canela.tv Geo
+https://amg00658-amg00658c2-lg-us-3415.playouts.now.amagi.tv/playlist.m3u8
+
+Origin Sports
+https://raycomsports-originsports-lg.amagi.tv/playlist.m3u8
+
+Pac 12 (AU)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amgx0019-amagicontentplu-pac12-lgau/playlist.m3u8
+
+Racing America
+https://racingamerica-lg.amagi.tv/playlist.m3u8
+
+Real Madrid TV Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/xumo-host-realmadridtv-lg/playlist.m3u8
+
+Sports News Highlights (AU)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amgx0019-amagicontentplu-sprtnwshlt-lgau/playlist.m3u8
+
+Sportsgrid
+https://sportsgrid-lg.amagi.tv/playlist.m3u8
+
+Sportsgrid (AU)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00315-sportsgrid-sportsgrid-lgau/playlist.m3u8
+
+Sportsgrid (CA) Geo
+https://sportsgrid-lg-ca.amagi.tv/playlist.m3u8
+
+Sportsgrid (US) Geo
+https://sportsgrid-lg-us.amagi.tv/playlist.m3u8
+
+Sportsgrid (US) alt
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/sportsgri-sportsgrid-lgus/playlist.m3u8
+
+Strong Mans Champion League (AU)
+https://rightsboosterltd-scl-1-au.lg.wurl.tv/playlist.m3u8
+
+Strong Mans Champion League (CA)
+https://rightsboosterltd-scl-1-ca.lg.wurl.tv/playlist.m3u8
+
+Strong Mans Champion League (GB)
+https://rightsboosterltd-scl-1-gb.lg.wurl.tv/playlist.m3u8
+
+Strong Mans Champion League (US)
+https://rightsboosterltd-scl-1-us.lg.wurl.tv/playlist.m3u8
+
+Squash TV (CA)
+https://amg12058-c15studio-amg12058c5-lg-ca-5915.playouts.now.amagi.tv/playlist.m3u8
+
+Squash TV (US)
+https://amg12058-c15studio-amg12058c5-lg-us-5874.playouts.now.amagi.tv/playlist.m3u8
+
+Team USA (US) Geo
+https://amg01416-amg01416c4-lg-us-4203.playouts.now.amagi.tv/playlist.m3u8
+
+Tennis Plus
+https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
+
+Tennis Channel (DE)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelde-lgde/playlist.m3u8
+
+The Jim Rome Show (US) Geo
+https://amg00276-aenetwork-amg00276c19-lg-us-4457.playouts.now.amagi.tv/playlist.m3u8
+
+Trace Sport Stars (AU)
+https://tracetv-tracesportstar-lgau.amagi.tv/playlist.m3u8
+
+Trace Sport Stars (BR)
+https://tracetv-tracesportsstar-lgbr.amagi.tv/playlist.m3u8
+
+Trace Sport Stars (CH) Geo
+https://trace-sportstars-lg-ch.amagi.tv/playlist.m3u8
+
+Trace Sport Stars (DE) Geo
+https://trace-sportstars-lg-de.amagi.tv/playlist.m3u8
+
+Trace Sport Stars (IT) Geo
+https://trace-sportstars-lg-it.amagi.tv/playlist.m3u8
+
+Trace Sport Stars (UK) Geo
+https://trace-sportstars-lg-uk.amagi.tv/playlist.m3u8
+
+Unbeaten (DE)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-lgde/playlist.m3u8
+
+Unbeaten (ES)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-lges/playlist.m3u8
+
+Unbeaten (FR)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-lgfr/playlist.m3u8
+
+Unbeaten (GB)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeatengb-lggb/playlist.m3u8
+
+Wedo Sports (AT)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00735-videosolutionsa-wedosports-lgat/playlist.m3u8
+
+Wedo Sports (DE)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00735-videosolutionsa-wedosports-lgde/playlist.m3u8
+
+World Poker Tour (US) Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00218-wptenterprisesi-worldpokertour-lgus/playlist.m3u8
+
+World Poker Tour (FI) Geo
+https://amg00218-amg00218c1-lg-fi-2765.playouts.now.amagi.tv/playlist/amg00218-wptenterprisesfast-worldpokertour-lgfi/playlist.m3u8
+
+World Poker Tour (GB) Geo
+https://amg00218-wptenterprises-amg00218c1-lg-gb-2283.playouts.now.amagi.tv/playlist/amg00218-wptenterprisesfast-worldpokertour-lggb/playlist.m3u8
+
+World Poker Tour (IE) Geo
+https://amg00218-amg00218c1-lg-ie-2758.playouts.now.amagi.tv/playlist/amg00218-wptenterprisesfast-worldpokertour-lgie/playlist.m3u8
+
+World Of Free Sport (AT)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-worldoffreespor-lgat/playlist.m3u8
+
+World of Free Sport (CH)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-worldoffreespor-lgch/playlist.m3u8
+
+World of Free Sport (DE)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-worldoffreespor-lgde/playlist.m3u8
+
+K-Star Golf
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5498
