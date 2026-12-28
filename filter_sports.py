@@ -328,3 +328,39 @@ def main() -> None:
     seen_final_urls = set()
 
     with ThreadPoolExecutor(max_workers=20) as pool:
+futures = [pool.submit(check_stream, item) for item in candidates]
+for fut in as_completed(futures):
+result = fut.result()
+if not result:
+continue
+extinf, final_url = result
+if final_url in seen_final_urls:
+continue
+seen_final_urls.add(final_url)
+match = re.search(r'group-title="([^"]*)"', extinf)
+group = match.group(1) if match else "International Sports"
+key = (group, normalize_channel_key(extract_channel_name(extinf)))
+grouped[key].append((extinf, final_url))
+output_entries = []
+for key in sorted(
+grouped.keys(), key=lambda item: (group_sort_key(item[0]), item[1])
+):
+streams = sorted(
+grouped[key],
+key=lambda item: quality_rank(item[0], item[1]),
+)[: 1 + MAX_BACKUPS_PER_CHANNEL]
+primary_extinf, primary_url = streams[0]
+output_entries.append((primary_extinf, primary_url))
+for idx, (backup_extinf, backup_url) in enumerate(streams[1:], start=1):
+output_entries.append((with_backup_label(backup_extinf, idx), backup_url))
+temp_file = OUTPUT_FILE + ".tmp"
+with open(temp_file, "w", encoding="utf-8") as f:
+f.write("#EXTM3U\n")
+for extinf, url in output_entries:
+f.write(f"{extinf}\n{url}\n")
+os.replace(temp_file, OUTPUT_FILE)
+print(
+f"Saved {len(output_entries)} working streams across {len(grouped)} channels to {OUTPUT_FILE}"
+)
+if name == "main":
+main()
