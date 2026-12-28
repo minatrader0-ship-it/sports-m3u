@@ -12,6 +12,30 @@ OUTPUT_FILE = "sports_open.m3u"
 TIMEOUT = 6
 MAX_BACKUPS_PER_CHANNEL = 3
 
+GROUP_RULES = [
+    (("iraq", "arab", "عراق", "عربي", "العراق", "كورد", "kurd"), "Iraq / Arabic"),
+    (("qatar", "bein", "alkass"), "Qatar / beIN"),
+    (("saudi", "sa_", "ssc", "ksa"), "Saudi Arabia"),
+    (("urd", "jordan"), "Jordan"),
+    (("tur", "turkey", "trt", "s sport", "tivibu"), "Turkey"),
+    (("eng", "uk", "bbc", "sky sports", "tnt sports", "premier sports"), "UK / English"),
+    (("de_", "germany", "german", "dazn de", "magenta"), "Germany"),
+    (("fr_", "france", "french", "canal+", "rmc", "lequipe"), "France"),
+    (("italy", "italian", "rai sport", "sportitalia"), "Italy"),
+    (("ca_", "canada", "tsn", "sportsnet"), "Canada"),
+    (("au_", "australia", "fox sports au", "kayo"), "Australia"),
+    (("br_", "brazil", "sportv", "premiere", "band sports"), "Brazil"),
+    (("ru_", "rus", "match", "матч"), "Russia"),
+    (("dan", "denmark", "tv2 sport", "viaplay dk"), "Denmark"),
+    (("tv4", "sweden", "svt"), "Sweden"),
+    (("ces", "czech", "o2 tv", "nova sport"), "Czechia"),
+    (("ron", "romania", "digi sport", "prima"), "Romania"),
+    (("srp", "serbia", "arena sport"), "Serbia"),
+    (("zho", "china", "cctv", "migu"), "China"),
+    (("ziggo", "netherlands", "espn nl"), "Netherlands"),
+    (("setanta",), "Setanta Sports"),
+]
+
 
 def is_excluded_host(host: str) -> bool:
     host = (host or "").lower()
@@ -40,6 +64,32 @@ def normalize_channel_key(name: str) -> str:
     return cleaned or name.lower().strip()
 
 
+def detect_group(extinf: str, source_stem: str) -> str:
+    channel_name = extract_channel_name(extinf)
+    haystack = f"{source_stem} {channel_name}".lower()
+    for keywords, label in GROUP_RULES:
+        if any(word in haystack for word in keywords):
+            return label
+    return "International Sports"
+
+
+def set_group_title(extinf: str, group: str) -> str:
+    safe_group = group.replace('"', "'")
+    if "," not in extinf:
+        return f'#EXTINF:-1 group-title="{safe_group}",{extinf.strip()}'
+    meta, name = extinf.rsplit(",", 1)
+    if re.search(r'group-title="[^"]*"', meta, flags=re.IGNORECASE):
+        meta = re.sub(
+            r'group-title="[^"]*"',
+            f'group-title="{safe_group}"',
+            meta,
+            flags=re.IGNORECASE,
+        )
+    else:
+        meta = f'{meta.strip()} group-title="{safe_group}"'
+    return f"{meta},{name.strip()}"
+
+
 def with_backup_label(extinf: str, backup_index: int) -> str:
     if "," not in extinf:
         return f"{extinf} [Backup {backup_index}]"
@@ -47,7 +97,7 @@ def with_backup_label(extinf: str, backup_index: int) -> str:
     return f"{meta},{name.strip()} [Backup {backup_index}]"
 
 
-def parse_file_entries(text: str, fallback_group: str) -> list[tuple[str, str]]:
+def parse_file_entries(text: str, source_stem: str) -> list[tuple[str, str]]:
     lines = [line.strip() for line in text.splitlines() if line.strip()]
     entries = []
     current_extinf = None
@@ -70,13 +120,15 @@ def parse_file_entries(text: str, fallback_group: str) -> list[tuple[str, str]]:
             continue
 
         if current_extinf:
-            entries.append((current_extinf, url))
+            raw_extinf = current_extinf
             current_extinf = None
         else:
             prefix = line[: match.start()].strip(" ,:-|\t")
-            name = prefix if prefix else f"{fallback_group} {idx}"
-            extinf = f'#EXTINF:-1 group-title="{fallback_group}",{name}'
-            entries.append((extinf, url))
+            name = prefix if prefix else f"{source_stem} {idx}"
+            raw_extinf = f"#EXTINF:-1,{name}"
+
+        group = detect_group(raw_extinf, source_stem)
+        entries.append((set_group_title(raw_extinf, group), url))
 
     return entries
 
@@ -123,7 +175,7 @@ def main() -> None:
                     seen_urls.add(url)
                     candidates.append((extinf, url))
 
-    grouped: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    grouped: dict[tuple[str, str], list[tuple[str, str]]] = defaultdict(list)
     seen_final_urls = set()
 
     with ThreadPoolExecutor(max_workers=20) as pool:
@@ -136,11 +188,13 @@ def main() -> None:
             if final_url in seen_final_urls:
                 continue
             seen_final_urls.add(final_url)
-            key = normalize_channel_key(extract_channel_name(extinf))
+            match = re.search(r'group-title="([^"]*)"', extinf)
+            group = match.group(1) if match else "International Sports"
+            key = (group, normalize_channel_key(extract_channel_name(extinf)))
             grouped[key].append((extinf, final_url))
 
     output_entries = []
-    for key in sorted(grouped.keys()):
+    for key in sorted(grouped.keys(), key=lambda item: (item[0].lower(), item[1])):
         streams = grouped[key][: 1 + MAX_BACKUPS_PER_CHANNEL]
         primary_extinf, primary_url = streams[0]
         output_entries.append((primary_extinf, primary_url))
@@ -161,4 +215,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
