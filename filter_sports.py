@@ -7,6 +7,21 @@ from urllib.parse import urlparse
 import requests
 
 SOURCES_DIR = Path("sources")
+REMOTE_PLAYLISTS = {
+    "Iraq / Arabic": [
+        "https://github.io",
+        "https://github.io",
+    ],
+    "Qatar / beIN": [
+        "https://github.io",
+    ],
+    "Saudi Arabia": [
+        "https://github.io",
+    ],
+    "Jordan": [
+        "https://github.io",
+    ],
+}
 EXCLUDED_HOST = "edge02.cdn.omxx.net"
 OUTPUT_FILE = "sports_open.m3u"
 TIMEOUT = 6
@@ -20,6 +35,11 @@ PRIORITY_GROUPS = [
     "Turkey",
     "UK / English",
 ]
+
+SPORTS_FILTER_REGEX = re.compile(
+    r"\b(sport|sports|spor|bein|beinxtra|alkass|al\s*kass|ssc|riyadiyah|dazn|espn|sky\s*sport|tnt\s*sport|eurosport|setanta|arena\s*sport|digi\s*sport|match\s*tv|tsn|sportsnet|fox\s*sport|ziggo|sportitalia|on\s*time)\b|وەرزش|رياضة|الرياضية|سبورت|الكأس|كأس",
+    re.IGNORECASE,
+)
 
 GROUP_RULES = [
     (
@@ -157,7 +177,9 @@ def normalize_channel_key(name: str) -> str:
     return cleaned or name.lower().strip()
 
 
-def detect_group(extinf: str, url: str, source_stem: str) -> str:
+def detect_group(extinf: str, url: str, source_stem: str, forced_group: str | None = None) -> str:
+    if forced_group:
+        return forced_group
     channel_name = extract_channel_name(extinf)
     haystack = f"{source_stem} {channel_name} {url}".lower()
     for pattern, label in GROUP_RULES:
@@ -190,7 +212,12 @@ def with_backup_label(extinf: str, backup_index: int) -> str:
     return f"{meta},{name.strip()} [Backup {backup_index}]"
 
 
-def parse_file_entries(text: str, source_stem: str) -> list[tuple[str, str]]:
+def parse_file_entries(
+    text: str,
+    source_stem: str,
+    forced_group: str | None = None,
+    require_sports_match: bool = False,
+) -> list[tuple[str, str]]:
     lines = [line.strip() for line in text.splitlines() if line.strip()]
     entries = []
     current_extinf = None
@@ -220,7 +247,10 @@ def parse_file_entries(text: str, source_stem: str) -> list[tuple[str, str]]:
             name = prefix if prefix else f"{source_stem} {idx}"
             raw_extinf = f"#EXTINF:-1,{name}"
 
-        group = detect_group(raw_extinf, url, source_stem)
+        if require_sports_match and not SPORTS_FILTER_REGEX.search(f"{raw_extinf} {url}"):
+            continue
+
+        group = detect_group(raw_extinf, url, source_stem, forced_group=forced_group)
         entries.append((set_group_title(raw_extinf, group), url))
 
     return entries
@@ -259,7 +289,9 @@ def main() -> None:
     candidates = []
 
     if SOURCES_DIR.exists():
-        for file_path in sorted(SOURCES_DIR.iterdir()):
+        for file_path in sorted(SOURCES_DIR.rglob("*")):
+            if not file_path.is_file():
+                continue
             if file_path.suffix.lower() not in (".txt", ".m3u", ".m3u8"):
                 continue
             text = file_path.read_text(encoding="utf-8", errors="ignore")
@@ -268,48 +300,31 @@ def main() -> None:
                     seen_urls.add(url)
                     candidates.append((extinf, url))
 
+    for group_name, urls in REMOTE_PLAYLISTS.items():
+        for remote_url in urls:
+            try:
+                resp = requests.get(
+                    remote_url,
+                    timeout=20,
+                    headers={"User-Agent": "Mozilla/5.0"},
+                )
+                resp.raise_for_status()
+                resp.encoding = resp.apparent_encoding or "utf-8"
+            except requests.RequestException as err:
+                print(f"Skipped remote {remote_url}: {err}")
+                continue
+
+            for extinf, url in parse_file_entries(
+                resp.text,
+                group_name,
+                forced_group=group_name,
+                require_sports_match=True,
+            ):
+                if url not in seen_urls:
+                    seen_urls.add(url)
+                    candidates.append((extinf, url))
+
     grouped: dict[tuple[str, str], list[tuple[str, str]]] = defaultdict(list)
     seen_final_urls = set()
 
     with ThreadPoolExecutor(max_workers=20) as pool:
-        futures = [pool.submit(check_stream, item) for item in candidates]
-        for fut in as_completed(futures):
-            result = fut.result()
-            if not result:
-                continue
-            extinf, final_url = result
-            if final_url in seen_final_urls:
-                continue
-            seen_final_urls.add(final_url)
-            match = re.search(r'group-title="([^"]*)"', extinf)
-            group = match.group(1) if match else "International Sports"
-            key = (group, normalize_channel_key(extract_channel_name(extinf)))
-            grouped[key].append((extinf, final_url))
-
-    output_entries = []
-    for key in sorted(
-        grouped.keys(), key=lambda item: (group_sort_key(item[0]), item[1])
-    ):
-        streams = sorted(
-            grouped[key],
-            key=lambda item: quality_rank(item[0], item[1]),
-        )[: 1 + MAX_BACKUPS_PER_CHANNEL]
-        primary_extinf, primary_url = streams[0]
-        output_entries.append((primary_extinf, primary_url))
-        for idx, (backup_extinf, backup_url) in enumerate(streams[1:], start=1):
-            output_entries.append((with_backup_label(backup_extinf, idx), backup_url))
-
-    temp_file = OUTPUT_FILE + ".tmp"
-    with open(temp_file, "w", encoding="utf-8") as f:
-        f.write("#EXTM3U\n")
-        for extinf, url in output_entries:
-            f.write(f"{extinf}\n{url}\n")
-    os.replace(temp_file, OUTPUT_FILE)
-
-    print(
-        f"Saved {len(output_entries)} working streams across {len(grouped)} channels to {OUTPUT_FILE}"
-    )
-
-
-if __name__ == "__main__":
-    main()
