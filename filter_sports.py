@@ -17,6 +17,8 @@ PRIORITY_GROUPS = [
     "Qatar / beIN",
     "Saudi Arabia",
     "Jordan",
+    "Turkey",
+    "UK / English",
 ]
 
 GROUP_RULES = [
@@ -52,6 +54,19 @@ def group_sort_key(group: str) -> tuple[int, str]:
     return (len(PRIORITY_GROUPS) + 1, group.lower())
 
 
+def quality_rank(extinf: str, url: str) -> int:
+    text = f"{extinf} {url}".lower()
+    if re.search(r"\b(4k|uhd|2160p?)\b", text):
+        return 0
+    if re.search(r"\b(fhd|full\s*hd|1080p?)\b", text):
+        return 1
+    if re.search(r"\b(hd|720p?)\b", text):
+        return 2
+    if re.search(r"\b(sd|480p?|360p?)\b", text):
+        return 4
+    return 3
+
+
 def is_excluded_host(host: str) -> bool:
     host = (host or "").lower()
     return host == EXCLUDED_HOST or host.endswith("." + EXCLUDED_HOST)
@@ -74,7 +89,7 @@ def extract_channel_name(extinf: str) -> str:
 
 def normalize_channel_key(name: str) -> str:
     cleaned = re.sub(r"\s*[\(\[].*?[\)\]]", "", name.lower())
-    cleaned = re.sub(r"\b(hd|fhd|uhd|4k|sd|720p|1080p)\b", "", cleaned)
+    cleaned = re.sub(r"\b(hd|fhd|uhd|4k|sd|720p|1080p|2160p)\b", "", cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
     return cleaned or name.lower().strip()
 
@@ -212,7 +227,10 @@ def main() -> None:
     for key in sorted(
         grouped.keys(), key=lambda item: (group_sort_key(item[0]), item[1])
     ):
-        streams = grouped[key][: 1 + MAX_BACKUPS_PER_CHANNEL]
+        streams = sorted(
+            grouped[key],
+            key=lambda item: quality_rank(item[0], item[1]),
+        )[: 1 + MAX_BACKUPS_PER_CHANNEL]
         primary_extinf, primary_url = streams[0]
         output_entries.append((primary_extinf, primary_url))
         for idx, (backup_extinf, backup_url) in enumerate(streams[1:], start=1):
