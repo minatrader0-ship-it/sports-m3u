@@ -1,0 +1,37 @@
+name: Update Sports M3U
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run filter script
+        run: python filter_sports.py
+
+      - name: Commit updated playlist
+        run: |
+          if [ -n "$(git status --porcelain sports_open.m3u)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@https://github.com"
+            git add sports_open.m3u
+            git commit -m "chore: update sports_open.m3u"
+            git push
+          fi
