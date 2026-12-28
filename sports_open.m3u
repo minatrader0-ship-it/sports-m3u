@@ -1,38 +1,4 @@
 #EXTM3U
-#EXTINF:0 group-title="International Sports",Entel Gol+ (1080p)
-http://186.33.57.100:8000/play/a2il/index.m3u8
-#EXTINF:0 group-title="International Sports",FOX Central (1080p)
-http://181.78.106.127:5000/play/a009/index.m3u8
-#EXTINF:0 group-title="International Sports",FOX Central ElSalvador (1080p)
-http://186.33.57.100:8000/play/a2po/index.m3u8
-#EXTINF:-1 group-title="International Sports",Hard Knocks Fighting Championship Ⓢ
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
-#EXTINF:-1 group-title="International Sports",Lóverseny közvetítés
-https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
-#EXTINF:-1 group-title="International Sports",N Sports
-https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
-#EXTINF:0 group-title="International Sports",NHL Network (1080p)
-https://nhl-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="International Sports",PFL MMA – Pluto TV
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/654a299cab05240008a12639/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 group-title="International Sports",Rete 8 Sport
-https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
-#EXTINF:-1 group-title="International Sports",Suspilne Sport
-http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
-#EXTINF:-1 group-title="International Sports",TNA Wrestling Channel (720p)
-https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImZhMGM2ZTMxLTUwYTItNGFlZS1iOGJkLThiZjYxNjM3NWU0OSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI2ZTQ3YjU0OC0wMjg3LTExZjItYTE5ZC0xNjg2YTg3NjcxNTAiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiYzEyMTg3YTUtMmVjNC00OWE2LWI0M2MtODMxMjNjYTZjNWVjIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImMxMjE4N2E1LTJlYzQtNDlhNi1iNDNjLTgzMTIzY2E2YzVlYyIsImZ3VmNJRDJDb3BwYSI6ImMxMjE4N2E1LTJlYzQtNDlhNi1iNDNjLTgzMTIzY2E2YzVlYyIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiYzEyMTg3YTUtMmVjNC00OWE2LWI0M2MtODMxMjNjYTZjNWVjIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODQzOTEwOTU5NCwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOll6RXlNVGczWVRVdE1tVmpOQzAwT1dFMkxXSTBNMk10T0RNeE1qTmpZVFpqTldWaiIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg1MjU1MDksImlhdCI6MTc5ODQzOTEwOSwianRpIjoiZGFjNjgyMjctZjJkMS00MWJkLTgyZTMtZjllMWIxZDIzNWU4In0.deDWIub---wElsV0PHhRNLpkchf53YwFcXeKQUobSRE&includeExtendedEvents=true
-#EXTINF:-1 group-title="International Sports",TOP Barca (1080p)
-https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
-#EXTINF:-1 group-title="International Sports",Ultimate Classic Wrestling – Pluto TV
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/652516fb7971630008a58e74/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 group-title="International Sports",Unbeaten Sports – Pluto TV
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c3b106dac71b00080a26d2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 group-title="International Sports",World Billiards Ⓢ
-https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
-#EXTINF:-1 group-title="International Sports",World poker tour – Pluto TV
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608016e446d73500075ea7e0/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 group-title="International Sports",XSport Ⓢ
-http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 #EXTINF:-1 group-title="Romania",Strongman Champions League (720p)
 https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Romania",Ziggo Prima  1409
@@ -84,15 +50,15 @@ https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 18
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 182
-https://dai.google.com/linear/hls/pa/event/7f3Wv6f7QEKfQna22jHqLQ/stream/4a80019c-9371-4203-909f-c0eb03137033:ATL/master.m3u8
+https://dai.google.com/linear/hls/pa/event/7f3Wv6f7QEKfQna22jHqLQ/stream/a424370e-3fa2-47ab-97c2-124361080e41:ATL/master.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 184
 https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/5e9f2c05172a0f0007db4786/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImZhMGM2ZTMxLTUwYTItNGFlZS1iOGJkLThiZjYxNjM3NWU0OSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI1NjRlZjJhMC0wMmEwLTExZjItODhiMS00YTNjNzNiMTQ3OTQiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiY2ZiZDBhOWItMWM3Zi00OTMxLWE0YzYtNTIyNmM1ZmRiMDU4IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImNmYmQwYTliLTFjN2YtNDkzMS1hNGM2LTUyMjZjNWZkYjA1OCIsImZ3VmNJRDJDb3BwYSI6ImNmYmQwYTliLTFjN2YtNDkzMS1hNGM2LTUyMjZjNWZkYjA1OCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiY2ZiZDBhOWItMWM3Zi00OTMxLWE0YzYtNTIyNmM1ZmRiMDU4IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODQ0OTgwNjc5NCwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOlkyWmlaREJoT1dJdE1XTTNaaTAwT1RNeExXRTBZell0TlRJeU5tTTFabVJpTURVNCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg1MzYyMDYsImlhdCI6MTc5ODQ0OTgwNiwianRpIjoiZmVhZjQ3NTMtMmNjNS00NDcxLWExYjUtOGVhYTBkODM2MjJlIn0.b-U6Hc-ab1yD5QOPvbHCcM89iWIVnbR_dD9oF47FnLw&includeExtendedEvents=true
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 190
-http://142.54.178.42:82/live/ystq.m3u8?jsbt=1798467353&jsbk=3b0329bac2660d656f3e8d2d1ddd6bae
+http://199.168.97.90:82/live/ystq.m3u8?jsbt=1798468044&jsbk=f80c8316475c247bdf149710e898ab5f
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 192
-http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1798467353&jsbk=d92048cdc98417e3c9f04a2b918153eb
+http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1798468044&jsbk=cf65b1069649df75c8dfef074ffd03fb
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 194
-http://142.54.178.42:82/live/fyzq.m3u8?jsbt=1798467353&jsbk=d527f97a01c8554d96bb362219152312
+http://173.208.128.194:82/live/fyzq.m3u8?jsbt=1798468044&jsbk=10ab4e593380b2b1b246a8ec7e6b8709
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 198
 http://45.171.64.30:6060/play/a00w/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 2
@@ -152,7 +118,7 @@ http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 278
 http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 28
-https://edge13.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+https://edge11.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 282
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 286
@@ -236,7 +202,7 @@ http://186.33.57.100:8000/play/a2r5/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 388
 http://186.33.57.100:8000/play/a2oo/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 390
-https://aegis.production-public.tubi.io/cdn/db55104b-0a4b-4ef7-b787-f2dfb5c2ce34/playlist.m3u8?token=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJkYjU1MTA0Yi0wYTRiLTRlZjctYjc4Ny1mMmRmYjVjMmNlMzQiLCJleHAiOjE3OTg3MjY1NTYsImlzcyI6ImFlZ2lzIn0.j2poNmFBCsaF6kg_gW-DNXBAsNsKW61cYNbMgcRaRFoAXlcSK-xEd7qwNMa_PCPMbBxwGj16gHZgnO6tbJvzRA
+https://aegis.production-public.tubi.io/cdn/db55104b-0a4b-4ef7-b787-f2dfb5c2ce34/playlist.m3u8?token=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJjaWQiOiJkYjU1MTA0Yi0wYTRiLTRlZjctYjc4Ny1mMmRmYjVjMmNlMzQiLCJleHAiOjE3OTg3MjcyNDcsImlzcyI6ImFlZ2lzIn0.hHjdPcNehKv3jSe9oDSJjlqwHjv9aKrXars5x5mWR_X4scHOpeMJbqQRrxpbyxFtI8zmQUvIq1xBk9Zs19Mz0Q
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 392
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 394
@@ -271,8 +237,6 @@ https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/63a0e33a45264d000850ed7e/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImZhMGM2ZTMxLTUwYTItNGFlZS1iOGJkLThiZjYxNjM3NWU0OSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI1NjRlOGZjNi0wMmEwLTExZjItODI3Zi1iZTkzM2MyZWE1ODMiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiODkyN2M4YWItODdiMy00OTViLWFjMDUtYWIwODIwZjlmOWNlIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6Ijg5MjdjOGFiLTg3YjMtNDk1Yi1hYzA1LWFiMDgyMGY5ZjljZSIsImZ3VmNJRDJDb3BwYSI6Ijg5MjdjOGFiLTg3YjMtNDk1Yi1hYzA1LWFiMDgyMGY5ZjljZSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiODkyN2M4YWItODdiMy00OTViLWFjMDUtYWIwODIwZjlmOWNlIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODQ0OTgwNjc5MSwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOk9Ea3lOMk00WVdJdE9EZGlNeTAwT1RWaUxXRmpNRFV0WVdJd09ESXdaamxtT1dObCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg1MzYyMDYsImlhdCI6MTc5ODQ0OTgwNiwianRpIjoiYzA4NTBlMDgtZDc0MC00ODRiLWE0ZGEtZDliZmZhNWU0NzlkIn0.9sGCRjUyUNl69YM49sqX1y65LLNNSQL62g74_BXVg58&includeExtendedEvents=true
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 425
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
-#EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 429
-http://15.204.246.24:8080/GolfChannelHD/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 433
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 435
@@ -280,7 +244,7 @@ https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 437
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 439
-https://livecdn-vthcm-bp.vieon.vn/f0376df01055d9cf78830f1d0ba1e27c/1798553757000/livetv/group-05/d3d81ce359479433b1ccf8d14c1d6578/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/d05d887e4dd634a6fc133d40d5fc28a5/1798554448000/livetv/group-05/d3d81ce359479433b1ccf8d14c1d6578/playlist.m3u8?c=a
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 441
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 443
@@ -324,13 +288,13 @@ https://live.mnb.mn/hls/mnb_sport.stream.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 525
 https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 527
-https://h.jcp.live.opencaster.com/play_src/index.m3u8?token=C4lRc7C8yndw8j6KpWX3ua9YJn8a2zCcxQv1qHqdrYU%3D
+https://h.jcp.live.opencaster.com/play_src/index.m3u8?token=sx6cu0fJdWEDxgZAsR%2Bumj8yRBev%2Bgu5tu7pJnq5dCA%3D
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 529
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 533
 https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 535
-https://mrtvott.com/d43057e7fd7e5df3f6eee5054a704aeb---/cache/MRTV-SPORT/master.m3u8
+https://mrtvott.com/f39a05f7575ec6f51c5c249d0a81159e---/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 539
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 541
@@ -475,6 +439,8 @@ https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 709
 http://85.117.61.84/setanta3/index.m3u8
+#EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 711
+http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 717
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 74
@@ -513,8 +479,8 @@ https://livesptfm.com/SPTFM/Live/playlist.m3u8
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 783
 http://media1.skifnet.by/sporttv/index.m3u8
-#EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 795
-https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 789
+https://origin-001.streamup.eu/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 797
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 799
@@ -603,20 +569,18 @@ https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 931
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 933
-http://45.170.130.224:8000/play/a020/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 935
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 947
-https://live-aburayhan1110.telewebion.ir/ek/varzesh/live/playlist.m3u8?isp=NA&city=NA
+https://live-aburayhan1113.telewebion.ir/ek/varzesh/live/playlist.m3u8?isp=NA&city=NA
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 949
-https://livecdn-vthcm-bp.vieon.vn/c5054c02c6d14969284e3f8ce501ec3b/1798553770000/livetv/group-02/759df25e7b439639ed0c2588b776735b/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/ef995f2ff151d5fce12a9e7086048f76/1798554460000/livetv/group-02/759df25e7b439639ed0c2588b776735b/playlist.m3u8?c=a
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 951
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 955
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 957
-https://livecdn-vthcm-bp.vieon.vn/d08e3b8c086e06e71f6d524e1c327511/1798553770000/livetv/group-03/4e67e0f5fbbf4398d4323a88108d1abe/playlist.m3u8?c=a
+https://livecdn-vthcm-bp.vieon.vn/91f2df3354e8b01013d37d8a27acc95f/1798554460000/livetv/group-03/4e67e0f5fbbf4398d4323a88108d1abe/playlist.m3u8?c=a
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 959
 http://186.33.57.100:8000/play/a1st/index.m3u8
 #EXTINF:-1 group-title="Turkey",Sports Category IPTV Channels 961
@@ -645,3 +609,37 @@ http://186.219.52.187/zoomoo/index.m3u8
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:-1 group-title="UK / English",BBC Radio 5 Sports Extra
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live_sports_extra&bitrate=320000
+#EXTINF:0 group-title="International Sports",Entel Gol+ (1080p)
+http://186.33.57.100:8000/play/a2il/index.m3u8
+#EXTINF:0 group-title="International Sports",FOX Central (1080p)
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:0 group-title="International Sports",FOX Central ElSalvador (1080p)
+http://186.33.57.100:8000/play/a2po/index.m3u8
+#EXTINF:-1 group-title="International Sports",Hard Knocks Fighting Championship Ⓢ
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
+#EXTINF:-1 group-title="International Sports",Lóverseny közvetítés
+https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
+#EXTINF:-1 group-title="International Sports",N Sports
+https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
+#EXTINF:0 group-title="International Sports",NHL Network (1080p)
+https://nhl-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="International Sports",PFL MMA – Pluto TV
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/654a299cab05240008a12639/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 group-title="International Sports",Rete 8 Sport
+https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
+#EXTINF:-1 group-title="International Sports",Suspilne Sport
+http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
+#EXTINF:-1 group-title="International Sports",TNA Wrestling Channel (720p)
+https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImZhMGM2ZTMxLTUwYTItNGFlZS1iOGJkLThiZjYxNjM3NWU0OSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI2ZTQ3YjU0OC0wMjg3LTExZjItYTE5ZC0xNjg2YTg3NjcxNTAiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiYzEyMTg3YTUtMmVjNC00OWE2LWI0M2MtODMxMjNjYTZjNWVjIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImMxMjE4N2E1LTJlYzQtNDlhNi1iNDNjLTgzMTIzY2E2YzVlYyIsImZ3VmNJRDJDb3BwYSI6ImMxMjE4N2E1LTJlYzQtNDlhNi1iNDNjLTgzMTIzY2E2YzVlYyIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiYzEyMTg3YTUtMmVjNC00OWE2LWI0M2MtODMxMjNjYTZjNWVjIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODQzOTEwOTU5NCwiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOll6RXlNVGczWVRVdE1tVmpOQzAwT1dFMkxXSTBNMk10T0RNeE1qTmpZVFpqTldWaiIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg1MjU1MDksImlhdCI6MTc5ODQzOTEwOSwianRpIjoiZGFjNjgyMjctZjJkMS00MWJkLTgyZTMtZjllMWIxZDIzNWU4In0.deDWIub---wElsV0PHhRNLpkchf53YwFcXeKQUobSRE&includeExtendedEvents=true
+#EXTINF:-1 group-title="International Sports",TOP Barca (1080p)
+https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="International Sports",Ultimate Classic Wrestling – Pluto TV
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/652516fb7971630008a58e74/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 group-title="International Sports",Unbeaten Sports – Pluto TV
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c3b106dac71b00080a26d2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 group-title="International Sports",World Billiards Ⓢ
+https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
+#EXTINF:-1 group-title="International Sports",World poker tour – Pluto TV
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608016e446d73500075ea7e0/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 group-title="International Sports",XSport Ⓢ
+http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
