@@ -22,27 +22,90 @@ PRIORITY_GROUPS = [
 ]
 
 GROUP_RULES = [
-    (("iraq", "arab", "عراق", "عربي", "العراق", "كورد", "kurd"), "Iraq / Arabic"),
-    (("qatar", "bein", "alkass"), "Qatar / beIN"),
-    (("saudi", "sa_", "ssc", "ksa"), "Saudi Arabia"),
-    (("urd", "jordan"), "Jordan"),
-    (("tur", "turkey", "trt", "s sport", "tivibu"), "Turkey"),
-    (("eng", "uk", "bbc", "sky sports", "tnt sports", "premier sports"), "UK / English"),
-    (("de_", "germany", "german", "dazn de", "magenta"), "Germany"),
-    (("fr_", "france", "french", "canal+", "rmc", "lequipe"), "France"),
-    (("italy", "italian", "rai sport", "sportitalia"), "Italy"),
-    (("ca_", "canada", "tsn", "sportsnet"), "Canada"),
-    (("au_", "australia", "fox sports au", "kayo"), "Australia"),
-    (("br_", "brazil", "sportv", "premiere", "band sports"), "Brazil"),
-    (("ru_", "rus", "match", "матч"), "Russia"),
-    (("dan", "denmark", "tv2 sport", "viaplay dk"), "Denmark"),
-    (("tv4", "sweden", "svt"), "Sweden"),
-    (("ces", "czech", "o2 tv", "nova sport"), "Czechia"),
-    (("ron", "romania", "digi sport", "prima"), "Romania"),
-    (("srp", "serbia", "arena sport"), "Serbia"),
-    (("zho", "china", "cctv", "migu"), "China"),
-    (("ziggo", "netherlands", "espn nl"), "Netherlands"),
-    (("setanta",), "Setanta Sports"),
+    (
+        r"\b(iraq|iraqi|arab|arabic|kurd|kurdistan|korek|rudaw|nrt|sharqiya|alrabiaa|ad\s*sport|dubai\s*sport|on\s*time)\b|عراق|عربي|العراق|كورد",
+        "Iraq / Arabic",
+    ),
+    (
+        r"\b(qatar|bein|beinxtra|alkass|al\s*kass)\b",
+        "Qatar / beIN",
+    ),
+    (
+        r"\b(saudi|ksa|ssc|riyadiyah)\b|(^|[_\-\s])sa([_\-\s]|$)",
+        "Saudi Arabia",
+    ),
+    (
+        r"\b(jordan|jordansport|urd)\b",
+        "Jordan",
+    ),
+    (
+        r"\b(turkey|turkish|trt\s*spor|trt\s*yildiz|s\s*sport|tivibu|aspor|a\s*spor|ht\s*spor)\b",
+        "Turkey",
+    ),
+    (
+        r"\b(uk|england|bbc|sky\s*sports|tnt\s*sports|premier\s*sports|itv\s*sport)\b",
+        "UK / English",
+    ),
+    (
+        r"\b(germany|german|dazn\s*de|magenta|sport1|sky\s*sport\s*de)\b|(^|[_\-\s])de([_\-\s]|$)",
+        "Germany",
+    ),
+    (
+        r"\b(france|french|canal\+|rmc\s*sport|lequipe)\b|(^|[_\-\s])fr([_\-\s]|$)",
+        "France",
+    ),
+    (
+        r"\b(italy|italian|rai\s*sport|sportitalia|sportoutdoor|samsungitaly)\b",
+        "Italy",
+    ),
+    (
+        r"\b(canada|tsn|sportsnet)\b|(^|[_\-\s])ca([_\-\s]|$)",
+        "Canada",
+    ),
+    (
+        r"\b(australia|fox\s*sports\s*au|kayo)\b|(^|[_\-\s])au([_\-\s]|$)",
+        "Australia",
+    ),
+    (
+        r"\b(brazil|sportv|premiere|band\s*sports)\b|(^|[_\-\s])br([_\-\s]|$)",
+        "Brazil",
+    ),
+    (
+        r"\b(russia|russian|match\s*tv|matchtv)\b|матч",
+        "Russia",
+    ),
+    (
+        r"\b(denmark|danish|tv2\s*sport|viaplay\s*dk)\b",
+        "Denmark",
+    ),
+    (
+        r"\b(sweden|swedish|tv4|svt)\b",
+        "Sweden",
+    ),
+    (
+        r"\b(czech|czechia|o2\s*tv|nova\s*sport)\b",
+        "Czechia",
+    ),
+    (
+        r"\b(romania|romanian|digi\s*sport|prima\s*sport)\b",
+        "Romania",
+    ),
+    (
+        r"\b(serbia|serbian|arena\s*sport)\b",
+        "Serbia",
+    ),
+    (
+        r"\b(china|chinese|cctv|migu)\b",
+        "China",
+    ),
+    (
+        r"\b(netherlands|dutch|ziggo|espn\s*nl)\b",
+        "Netherlands",
+    ),
+    (
+        r"\b(setanta)\b",
+        "Setanta Sports",
+    ),
 ]
 
 
@@ -94,11 +157,11 @@ def normalize_channel_key(name: str) -> str:
     return cleaned or name.lower().strip()
 
 
-def detect_group(extinf: str, source_stem: str) -> str:
+def detect_group(extinf: str, url: str, source_stem: str) -> str:
     channel_name = extract_channel_name(extinf)
-    haystack = f"{source_stem} {channel_name}".lower()
-    for keywords, label in GROUP_RULES:
-        if any(word in haystack for word in keywords):
+    haystack = f"{source_stem} {channel_name} {url}".lower()
+    for pattern, label in GROUP_RULES:
+        if re.search(pattern, haystack, flags=re.IGNORECASE):
             return label
     return "International Sports"
 
@@ -157,7 +220,7 @@ def parse_file_entries(text: str, source_stem: str) -> list[tuple[str, str]]:
             name = prefix if prefix else f"{source_stem} {idx}"
             raw_extinf = f"#EXTINF:-1,{name}"
 
-        group = detect_group(raw_extinf, source_stem)
+        group = detect_group(raw_extinf, url, source_stem)
         entries.append((set_group_title(raw_extinf, group), url))
 
     return entries
